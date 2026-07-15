@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yourandii.github.io/meiridasaigy/sitemap.xml
